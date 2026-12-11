@@ -1,0 +1,15 @@
+# Core Web Framework
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.19
+pydantic==2.10.3
+
+# Machine Learning & Data Processing
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.2.1
+joblib==1.4.2
+
+# Testing & HTTP Client
+pytest==8.3.4
+httpx==0.28.1
